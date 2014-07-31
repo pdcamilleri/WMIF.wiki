@@ -64,7 +64,7 @@ What option did they end up choosing?
 ### 4. Distributional Chart
 What % do you think the next review will fall under 1-10, 11-20, ..., 91-100
 
-## Analytics and other stuff
+## Analytics
 
 ### 1. Outcome order
 Record the exact order with which outcomes are presented, even though they will be randomly presented each time.
@@ -77,13 +77,8 @@ Record how much time does the user takes to make their decision.
 ### 3. Strength of Preference (Advanced)
 Research indicates the route the mouse takes to get to the decision is a more accurate way of measuring strength of a users preference compared to asking them directly.
 
-### 4. Given a list of experiences, generate other formats from that list, e.g. the description, dist., simul, word cloud.
+## Process Issues
 
+### 1. Use proper database to store information, e.g. MySQL
 
-
-
-
-
-
-
-
+### 2. Given a list of experiences, generate other formats from that list, e.g. the description, dist., simul, word cloud.
