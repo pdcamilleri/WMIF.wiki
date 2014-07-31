@@ -64,6 +64,14 @@ What option did they end up choosing?
 ### 4. Distributional Chart
 What % do you think the next review will fall under 1-10, 11-20, ..., 91-100
 
+### 5. Demographics
+* Country
+* age
+* gender
+* income
+* politics
+* etc.
+
 ## Analytics
 
 ### 1. Outcome order
