@@ -1,8 +1,6 @@
 # WMIF
 
-## Summary
-
-IVs
+## IV's
 
 ### 1. Information Format
 How the information will be presented to the user:
