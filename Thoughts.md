@@ -2,6 +2,10 @@ Check user has JS enabled.
 
 Check user has decent browser (i.e. no old IE)
 
+Set of 3 choices possible, not just 2.
+
+design of the game + all pages?
+
 ***
 
 Need to be able to have one or all of the information formats presented at the same time. So perhaps just grab the outcomes from the data file, then have a function `displayProduct()` which takes the outcomes and knows what formats needs to be created, and not only creates the new formats (by transforming the original data) but puts them on the page. Something like
