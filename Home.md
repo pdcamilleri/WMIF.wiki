@@ -5,9 +5,9 @@
 ### 1. Information Format
 How the information will be presented to the user:
 * Description
-* Experience
+* Experience - "see next sample"
 * Distribution
-* Simultaneous
+* Simultaneous - sqrt grid with remainder
 * World cloud
 * (Average - different from the rest, cant recreate the experience from this)
 
