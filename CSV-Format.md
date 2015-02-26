@@ -1,7 +1,14 @@
 CSV files are saved under a results directory with the id of the user from the database (this is just a number that increments starting).
 
-General order of each line in the results CSV file can be seen from the order in which data is appended to each line in the CSV file:
+Some terminology
 
+Problem id is a number referring to the number of problems on the page (currently only 1).
+
+Option (or optn) is a choice between the first or second product.
+
+The order is always product A then B. 
+
+General order of each line in the results CSV file can be seen from the order in which data is appended to each line in the CSV file:
 
     $str .= $demographics;
     $str .= createChoiceString($cxn, $row);
@@ -16,7 +23,6 @@ General order of each line in the results CSV file can be seen from the order in
 
 
 The exact order of the unique sections is:
-
 
     demographics
     $str .= "$row[id],";
