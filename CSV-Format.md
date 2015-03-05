@@ -32,11 +32,13 @@ The exact order of the unique sections is:
     $str .= "$row[education],";
     $str .= "$row[employment],";
     $str .= "$row[marital],";
+    $str .= "$row[income],";
     choice
     $str .= "$row[problem_id],";
     $str .= "$row[chose_risky],";
     $str .= "$row[choice_strength],";
     $str .= "$row[friend_recommendation],";
+    $str .= "$row[why],";
     confidence interval
     $str .= "$row[optn],";
     $str .= "$row[lower],";
