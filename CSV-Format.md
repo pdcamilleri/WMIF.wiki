@@ -20,7 +20,7 @@ General order of each line in the results CSV file can be seen from the order in
     $str .= createFormatsShownString($cxn, $id, $problemId);
     $str .= createExperienceValuesString($cxn, $id, $problemId);
     $str .= createSimultaneousValuesString($cxn, $id, $problemId);
-
+    $str .= createAttentionCheckString($cxn, $id, $problemId);
 
 The exact order of the unique sections is:
 
