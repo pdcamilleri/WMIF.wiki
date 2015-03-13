@@ -1,64 +1,73 @@
-CSV files are saved under a results directory with the id of the user from the database (this is just a number that increments starting).
+id - id used by the database, increments from 1..., is unique
+mid - id given to the user online
+male - 1 if they are male, 0 if they are female
+age - age
+education - 1 up to ...
+employment - 1 up to
+marital - 1 up to 
+income - 1 up to 
 
-Some terminology
+problem_id - 1 up to the number of lines in the input csv file. 1 for the first problem the user plays, 2 for the next, etc...
+chose_risky - the output of the choice they make (the two buttons) after the exploration phase. 1 if they chose the risky option, 0 for safe option (check)
+choice strength - what radio button they chose for "how strongly do you feel about this choice", 1 = strong disagree ... 7 strongly agree
+friend recommendation, the "how likely are you to recommend to a friend" thing 1 = strongly disagree, 7 = strongly agree
+why - some text that explains why they made their choice.
 
-Problem id is a number referring to the number of problems on the page (currently only 1).
-
-Option (or optn) is a choice between the first or second product.
-
-The order is always product A then B. 
-
-General order of each line in the results CSV file can be seen from the order in which data is appended to each line in the CSV file:
-
-    $str .= $demographics;
-    $str .= createChoiceString($cxn, $row);
-    ...
-    $str .= createSampleString($cxn, $id, $problemId);
-    $str .= createConfidenceIntervalString($cxn, $id, $problemId);
-    $str .= createSliderString($cxn, $id, $problemId);
-    $str .= createOriginalValuesString($cxn, $id, $problemId);
-    $str .= createFormatsShownString($cxn, $id, $problemId);
-    $str .= createExperienceValuesString($cxn, $id, $problemId);
-    $str .= createSimultaneousValuesString($cxn, $id, $problemId);
-    $str .= createAttentionCheckString($cxn, $id, $problemId);
-
-The exact order of the unique sections is:
-
-    demographics
-    $str .= "$row[id],";
-    $str .= "$row[mid],";
-    $str .= "$row[male],";
-    $str .= "$row[age],";
-    $str .= "$row[education],";
-    $str .= "$row[employment],";
-    $str .= "$row[marital],";
-    $str .= "$row[income],";
-    choice
-    $str .= "$row[problem_id],";
-    $str .= "$row[chose_risky],";
-    $str .= "$row[choice_strength],";
-    $str .= "$row[friend_recommendation],";
-    $str .= "$row[why],";
-    confidence interval
-    $str .= "$row[optn],";
-    $str .= "$row[lower],";
-    $str .= "$row[best],";
-    $str .= "$row[upper],";
-    formats shown
-    $str .= "$row[average_shown],";
-    $str .= "$row[description_shown],";
-    $str .= "$row[description_random],";
-    $str .= "$row[frequency_shown],";
-    $str .= "$row[frequency_random],";
-    $str .= "$row[distribution_shown],";
-    $str .= "$row[distribution_random],";
-    $str .= "$row[wordcloud_shown],";
-    $str .= "$row[simultaneous_shown],";
-    $str .= "$row[simultaneous_random],";
-    $str .= "$row[experience_shown],";
-    $str .= "$row[experience_random],";
+number of samples for option a - how many samples were selected for the first problem.
+number of samples for option b - how many samples were selected for the second problem.
 
 
-For the remaining sections, we just have numbers. So for the slider section, 10 numbers, from 1-10, numbers for each slider option, first 10 for product A then product B. Same goes for the Original values (these are the values as they would have appeared given no randomisation, i.e. taken straight from the input CSV file). The ExperienceValues are the values that were shown in the experience format, in the order that the participant experienced them. The Simultaneous values are the values as the participant experienced them.
+confidence interval lower - obvious
+confidence interval best - obvious
+confidence interval upper - obvious
 
-Finally the formats shown. If a format was shown, it will be a 1. If it was random, it should also be a 1, otherwise 0.
+slider a value for 1 - 
+slider a value for 2 - 
+slider a value for 3 - 
+slider a value for 4 - 
+slider a value for 5 - 
+slider a value for 6 - 
+slider a value for 7 - 
+slider a value for 8 - 
+slider a value for 9 - 
+slider a value for 10 - 
+
+
+slider b value for 1 - 
+slider b value for 2 - 
+slider b value for 3 - 
+slider b value for 4 - 
+slider b value for 5 - 
+slider b value for 6 - 
+slider b value for 7 - 
+slider b value for 8 - 
+slider b value for 9 - 
+slider b value for 10 - 
+
+values taken from the input file for option a - there should be the same number of entries here as samples that were specified for option a. these are just the numbers that were used.
+values taken from the input file for option b- there should be the same number of entries here as samples that were specified for option b. these are just the numbers that were used.
+
+average shown - 1 if this format was shown, 0 if not
+description shown - 1 if shown
+description random - 1 if random, 0 if not
+frequency shown - 
+frequency random -
+distribution shown - 
+distribution random -
+wordcloud shown -
+simultaneous shown -
+simultaneous random -
+experience shown -
+experience random -
+is switched - 1 if the two formats were switched when presented to the participant, compared to how they appeared in the input file
+
+variable again corresponding to the number of samples specified for the experience condition option a
+variable again corresponding to the number of samples specified for the experience condition option b
+
+
+variable again corresponding to the number of samples specified for the simultaneous condition option a
+
+variable again corresponding to the number of samples specified for the simultaneous condition option b
+
+attention format - whether or not they correctly answered the attention check question on the correct format. 1 = correct, 0 = incorrect.
+attention samples - whether or not they correctly answered the question on the correct number of samples they were presented with. 1 = correct, 0 = incorrect
