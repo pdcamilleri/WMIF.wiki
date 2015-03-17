@@ -11,7 +11,7 @@ The format of each csv file:
 
 * problem_id - 1 up to the number of lines in the input csv file. 1 for the first problem the user plays, 2 for the next, etc...
 * chose_risky - the output of the choice they make (the two buttons) after the exploration phase. 1 if they chose the risky option, 0 for safe option (check)
-* choice strength - what radio button they chose for "how strongly do you feel about this choice", 1 = * strong disagree ... 7 strongly agree
+* choice strength - what radio button they chose for "how strongly do you feel about this choice", 1 = strong agree with produce A ... 7 strongly agree with product B
 * friend recommendation, the "how likely are you to recommend to a friend" thing 1 = strongly disagree, 7 = strongly agree
 * why - some text that explains why they made their choice.
 
