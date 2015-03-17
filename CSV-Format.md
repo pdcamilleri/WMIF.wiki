@@ -61,7 +61,7 @@ The format of each csv file:
 * simultaneous random -
 * experience shown -
 * experience random -
-* is switched - 1 if the two formats were switched when presented to the participant, compared to how they appeared in the input file
+* is switched - 1 if the two options were switched when presented to the participant, compared to how they appeared in the input file
 
 * variable again corresponding to the number of samples specified for the experience condition option a
 * variable again corresponding to the number of samples specified for the experience condition option b
